@@ -51,7 +51,7 @@
       var formData = new FormData();
       formData.append("email", email);
 
-      fetch(scriptURL, { method: "POST", body: formData })
+      fetch(scriptURL, { method: "POST", mode: "no-cors", body: formData })
         .then(function() {
           msg.style.color = "#1a7f37";
           msg.innerText = "Success! Check your inbox (and Spam folder) for the PDF.";
